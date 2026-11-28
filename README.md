@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261127/mfzlyy/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/mfzlyy/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-A one-page broadsheet infographic of the world's news on Friday 27 November 2026: 34 stories across six regions, with hand-drawn SVG scenes, a seat chart, a market chart and a markets ticker. The image is rendered from `render/news.html` with headless Chrome; `main.ts` checks it and writes it to `/output/entry.png`.
+A one-page broadsheet infographic of the world's news on Friday 27 November 2026: 40 stories: 16 hand-drawn SVG scene tiles (with a seat chart and a market chart), 24 short briefs and a markets ticker. The image is rendered from `render/news.html` with headless Chrome; `main.ts` checks it and writes it to `/output/entry.png`.
 
 ## Run it
 

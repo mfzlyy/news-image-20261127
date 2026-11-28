@@ -10,259 +10,277 @@
 :root { --ink: #16181d; --paper: #f7f2e8; --red: #c4122f; --muted: #4a4f59; --rule: #1d1f24; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--paper); color: var(--ink); font-family: 'Cond', sans-serif; }
-.page { position: absolute; inset: 0; padding: 10px 14px 0; }
-
-.mast { display: flex; align-items: flex-end; justify-content: space-between; height: 78px; border-bottom: 3px double var(--rule); padding-bottom: 6px; }
-.mast .kick { font-family: 'Head'; font-weight: 600; letter-spacing: 3px; color: var(--red); font-size: 15px; }
-.mast h1 { font-family: 'Mast'; font-weight: 900; font-size: 50px; line-height: 50px; letter-spacing: -0.5px; }
-.mast .box { text-align: right; font-family: 'Head'; font-size: 14px; line-height: 18px; color: var(--muted); letter-spacing: 0.5px; }
+.page { position: absolute; inset: 0; padding: 8px 12px 0; }
+.mast { display: flex; align-items: flex-end; justify-content: space-between; height: 74px; border-bottom: 3px double var(--rule); padding-bottom: 5px; }
+.mast .kick { font-family: 'Head'; font-weight: 600; letter-spacing: 3px; color: var(--red); font-size: 14px; }
+.mast h1 { font-family: 'Mast'; font-weight: 900; font-size: 48px; line-height: 48px; letter-spacing: -0.5px; }
+.mast .box { text-align: right; font-family: 'Head'; font-size: 13.5px; line-height: 17px; color: var(--muted); }
 .mast .box b { color: var(--ink); font-weight: 600; font-size: 17px; }
-
-.rowA { display: grid; grid-template-columns: 590px 1fr; gap: 12px; margin-top: 8px; height: 330px; }
-.lead, .side { position: relative; }
-.scene { display: block; border: 1px solid var(--rule); }
-.tagline { font-family: 'Head'; font-weight: 600; font-size: 12.5px; letter-spacing: 1.6px; color: var(--red); margin-top: 6px; }
-.lead h2 { font-family: 'Head'; font-weight: 700; font-size: 27px; line-height: 30px; letter-spacing: -0.2px; }
-.side h2 { font-family: 'Head'; font-weight: 700; font-size: 21px; line-height: 24px; }
-.deck { font-size: 14px; line-height: 17px; color: #22252b; margin-top: 3px; }
-.deck b { color: var(--ink); }
-
-.rowB { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 8px; height: 168px; border-top: 2px solid var(--rule); padding-top: 7px; }
-.card { position: relative; }
-.card .k { font-family: 'Head'; font-weight: 600; font-size: 12px; letter-spacing: 1.4px; color: var(--red); }
-.card h3 { font-family: 'Head'; font-weight: 700; font-size: 16.5px; line-height: 19px; }
-.card p { font-size: 12.5px; line-height: 15px; color: #2a2d33; }
-.card svg { display: block; }
-
-.rowC { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 6px; border-top: 2px solid var(--rule); }
-.col { padding: 6px 9px 0; border-left: 1px solid #b9b2a5; }
-.col:first-child { border-left: 0; padding-left: 0; }
-.col:last-child { padding-right: 0; }
-.col h4 { font-family: 'Head'; font-weight: 700; font-size: 14px; letter-spacing: 2px; color: #fff; padding: 2px 6px; margin-bottom: 4px; display: inline-block; }
-.it { font-size: 13px; line-height: 15.5px; margin-bottom: 5px; }
-.it b { font-family: 'Head'; font-weight: 600; letter-spacing: 0.4px; font-size: 12.5px; color: var(--red); margin-right: 3px; }
-
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 6px; border-top: 2px solid var(--rule); }
-.grid .col { padding: 5px 9px 0; border-left: 1px solid #b9b2a5; }
-.grid .col:first-child { border-left: 0; padding-left: 0; }
-.grid .col:last-child { padding-right: 0; }
-.sec { margin-bottom: 4px; }
-.sec h4 { font-family: 'Head'; font-weight: 700; font-size: 13px; letter-spacing: 1.6px; color: #fff; padding: 2px 6px 1px; margin-bottom: 3px; display: flex; align-items: center; gap: 5px; }
-.grid .it { font-size: 12.8px; line-height: 14.6px; margin-bottom: 3.5px; }
-.grid .it b { font-size: 12.2px; }
-.band { row-gap: 6px; margin-top: 4px; border-top: 2px solid var(--rule); padding-top: 5px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.band .t { display: flex; gap: 6px; align-items: flex-start; }
-.band svg { flex: none; }
-.band .it { margin: 0; }
-
-.ticker { position: absolute; left: 0; right: 0; bottom: 0; height: 40px; background: var(--ink); color: #fff; display: flex; align-items: center; gap: 14px; padding: 0 14px; font-family: 'Head'; font-size: 14.5px; letter-spacing: 0.3px; white-space: nowrap; }
-.ticker .lbl { background: var(--red); padding: 3px 7px; font-weight: 700; letter-spacing: 1.5px; }
-.ticker .up { color: #7ee08f; }
-.ticker .dn { color: #ff8a8a; }
-.src { position: absolute; left: 14px; right: 14px; bottom: 44px; font-size: 10.5px; color: var(--muted); }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 177px; gap: 6px 10px; margin-top: 7px; }
+.tile svg { display: block; width: 100%; height: 92px; border: 1px solid var(--rule); }
+.tile .k { font-family: 'Head'; font-weight: 600; font-size: 11.5px; letter-spacing: 1.3px; color: var(--red); margin-top: 3px; line-height: 14px; }
+.tile h3 { font-family: 'Head'; font-weight: 700; font-size: 15.6px; line-height: 18px; }
+.lbl { font-family: 'Head'; font-weight: 600; font-size: 12px; }
+.also { margin-top: 4px; border-top: 2px solid var(--rule); padding-top: 3px; }
+.also h4 { font-family: 'Head'; font-weight: 700; font-size: 13px; letter-spacing: 2px; background: var(--ink); color: #fff; display: inline-block; padding: 1px 7px; margin-bottom: 3px; }
+.cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 10px; }
+.it { font-size: 12.8px; line-height: 16px; white-space: nowrap; overflow: hidden; }
+.it b { font-family: 'Head'; font-weight: 600; font-size: 12px; letter-spacing: 0.4px; color: var(--red); margin-right: 4px; }
+.src { position: absolute; left: 12px; right: 12px; bottom: 43px; font-size: 10.5px; color: var(--muted); }
+.ticker { position: absolute; left: 0; right: 0; bottom: 0; height: 39px; background: var(--ink); color: #fff; display: flex; align-items: center; gap: 14px; padding: 0 12px; font-family: 'Head'; font-size: 14.5px; white-space: nowrap; }
+.ticker .tag { background: var(--red); padding: 3px 7px; font-weight: 700; letter-spacing: 1.5px; }
+.up { color: #7ee08f; } .dn { color: #ff8a8a; }
 </style>
 </head>
 <body>
 <div class="page">
-
   <header class="mast">
-    <div>
-      <div class="kick">THE WORLD IN ONE DAY · DAILY NEWS SUMMARY</div>
-      <h1>Friday 27 November 2026</h1>
-    </div>
-    <div class="box"><b>37 stories · 8 sections</b><br>events of 27 Nov 2026, as reported that day<br>by wire services and the UN</div>
+    <div><div class="kick">THE WORLD IN ONE DAY · DAILY NEWS SUMMARY</div><h1>Friday 27 November 2026</h1></div>
+    <div class="box"><b>40 stories · 16 drawn scenes</b><br>events of 27 Nov 2026, as reported that day<br>by wire services, the UN and WHO</div>
   </header>
 
-  <section class="rowA">
-    <article class="lead">
-      <svg class="scene" width="590" height="178" viewBox="0 0 590 178">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b779"/><stop offset="1" stop-color="#f6dcae"/></linearGradient>
-          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f7f9c"/><stop offset="1" stop-color="#25546d"/></linearGradient>
-          <radialGradient id="boom"><stop offset="0" stop-color="#fff6c2"/><stop offset=".45" stop-color="#ffb02e"/><stop offset="1" stop-color="#e2461c"/></radialGradient>
-        </defs>
-        <rect width="590" height="178" fill="url(#sky)"/>
-        <path d="M0 132 L120 124 L200 130 L215 178 L0 178Z" fill="#d6ac6e"/>
-        <path d="M200 130 Q300 124 400 130 L470 128 L470 178 L215 178Z" fill="url(#sea)"/>
-        <path d="M470 128 L590 120 L590 178 L470 178Z" fill="#cfa064"/>
-        <!-- Kuwait air-defence station -->
-        <rect x="40" y="104" width="62" height="26" fill="#8a7a63"/>
-        <rect x="48" y="112" width="10" height="18" fill="#5d5141"/>
-        <path d="M108 130 L116 98 L124 130Z" fill="#6e6250"/>
-        <ellipse cx="116" cy="94" rx="15" ry="7" fill="#b9b3a6" stroke="#5d5141" stroke-width="2" transform="rotate(-20 116 94)"/>
-        <circle cx="82" cy="94" r="22" fill="url(#boom)"/>
-        <circle cx="70" cy="70" r="13" fill="#6b6b6b" opacity=".7"/><circle cx="86" cy="62" r="16" fill="#555" opacity=".65"/><circle cx="102" cy="52" r="12" fill="#666" opacity=".55"/>
-        <!-- drones -->
-        <g fill="#22252b">
-          <path d="M150 40 l-22 6 l22 6 l-4 -6z"/><path d="M146 46 l6 -10 l2 10 l-2 10z"/>
-          <path d="M196 26 l-22 6 l22 6 l-4 -6z"/><path d="M192 32 l6 -10 l2 10 l-2 10z"/>
-        </g>
-        <path d="M152 46 L240 30 M198 32 L280 16" stroke="#22252b" stroke-width="1.4" stroke-dasharray="4 4"/>
-        <!-- disabled ship in Gulf of Oman -->
-        <path d="M262 140 L372 140 L362 156 L272 156Z" fill="#2c2f36"/>
-        <rect x="282" y="126" width="16" height="14" fill="#c4122f"/><rect x="300" y="126" width="16" height="14" fill="#e0a126"/><rect x="318" y="126" width="16" height="14" fill="#3c6e91"/><rect x="336" y="130" width="14" height="10" fill="#f0f0f0"/>
-        <rect x="352" y="118" width="12" height="22" fill="#e9e6df"/>
-        <circle cx="270" cy="132" r="8" fill="#ff9a2e"/><circle cx="262" cy="118" r="9" fill="#555" opacity=".7"/><circle cx="252" cy="104" r="11" fill="#666" opacity=".55"/>
-        <path d="M310 70 l28 -4 l-10 4 l10 4z M318 70 l4 -9 l3 9 l-3 9z" fill="#22252b"/>
-        <!-- Jazan refinery -->
-        <rect x="490" y="96" width="9" height="32" fill="#7b6e5c"/><rect x="505" y="84" width="9" height="44" fill="#7b6e5c"/>
-        <ellipse cx="540" cy="118" rx="18" ry="10" fill="#9a8c76"/><rect x="522" y="108" width="36" height="20" fill="#9a8c76"/><ellipse cx="540" cy="108" rx="18" ry="6" fill="#b3a68f"/>
-        <rect x="562" y="104" width="22" height="24" fill="#8b7d68"/>
-        <path d="M509 84 q-8 -14 2 -26 q2 12 8 6 q4 12 -10 20z" fill="#ff8a1e"/>
-        <circle cx="522" cy="44" r="14" fill="#4f4f4f" opacity=".75"/><circle cx="540" cy="28" r="16" fill="#5d5d5d" opacity=".6"/>
-        <!-- labels -->
-        <g font-family="Head" font-weight="600" font-size="12.5" fill="#fff">
-          <rect x="8" y="140" width="176" height="30" fill="#16181d"/>
-          <text x="14" y="153">KUWAIT · drone attack</text><text x="14" y="166" font-weight="400">2 Italian technicians killed</text>
-          <rect x="236" y="160" width="190" height="16" fill="#16181d"/>
-          <text x="242" y="172">GULF OF OMAN · ship disabled by US</text>
-          <rect x="452" y="140" width="132" height="30" fill="#16181d"/>
-          <text x="458" y="153">JAZAN, SAUDI ARABIA</text><text x="458" y="166" font-weight="400">refinery hit, 1 killed</text>
-        </g>
+  <section class="tiles">
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b779"/><stop offset="1" stop-color="#f6dcae"/></linearGradient>
+        <radialGradient id="boom"><stop offset="0" stop-color="#fff6c2"/><stop offset=".45" stop-color="#ffb02e"/><stop offset="1" stop-color="#e2461c"/></radialGradient></defs>
+        <rect width="245" height="86" fill="url(#dusk)"/><path d="M0 66 L245 60 L245 86 L0 86Z" fill="#d6ac6e"/>
+        <rect x="30" y="48" width="50" height="20" fill="#8a7a63"/><path d="M86 68 L92 44 L98 68Z" fill="#6e6250"/>
+        <ellipse cx="92" cy="41" rx="12" ry="5" fill="#b9b3a6" stroke="#5d5141" stroke-width="1.5" transform="rotate(-20 92 41)"/>
+        <circle cx="58" cy="44" r="17" fill="url(#boom)"/><circle cx="48" cy="22" r="9" fill="#666" opacity=".65"/><circle cx="62" cy="15" r="10" fill="#555" opacity=".55"/>
+        <g fill="#22252b"><path d="M150 26 l-20 5 l20 5 l-4 -5z"/><path d="M146 31 l5 -9 l2 9 l-2 9z"/><path d="M200 14 l-20 5 l20 5 l-4 -5z"/><path d="M196 19 l5 -9 l2 9 l-2 9z"/></g>
+        <path d="M152 31 L235 18 M202 19 L245 12" stroke="#22252b" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <rect x="150" y="66" width="90" height="16" fill="#16181d"/><text x="156" y="78" class="lbl" fill="#fff">KUWAIT · 2 killed</text>
       </svg>
-      <div class="tagline">MIDDLE EAST · GULF ESCALATION</div>
-      <h2>Drone attack on Kuwait kills two Italians; UN chief Guterres condemns it as Iran denies any role</h2>
-      <p class="deck"><b>US military</b> says it disabled the M/V Pacific Archer as it tried to run its blockade of Iranian ports · <b>Saudi Aramco</b>'s Jazan refinery hit by a projectile · <b>Saudi-led coalition</b> says it destroyed 50 Houthi targets in Yemen · <b>Oil:</b> Brent $95.44, first weekly gain in November</p>
+      <div class="k">MIDDLE EAST · KUWAIT</div>
+      <h3>Drone attack on Kuwait kills two Italians; UN chief condemns it, Iran denies any role</h3>
     </article>
 
-    <article class="side">
-      <svg class="scene" width="394" height="140" viewBox="0 0 396 140" preserveAspectRatio="none">
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#cfe1ea"/><rect y="52" width="245" height="34" fill="#2f6b88"/>
+        <path d="M40 60 L180 60 L168 78 L52 78Z" fill="#2c2f36"/>
+        <rect x="64" y="44" width="20" height="16" fill="#c4122f"/><rect x="86" y="44" width="20" height="16" fill="#e0a126"/><rect x="108" y="44" width="20" height="16" fill="#3c6e91"/><rect x="130" y="48" width="18" height="12" fill="#f0f0f0"/><rect x="152" y="34" width="14" height="26" fill="#e9e6df"/>
+        <circle cx="48" cy="52" r="8" fill="#ff9a2e"/><circle cx="40" cy="36" r="10" fill="#555" opacity=".7"/><circle cx="30" cy="20" r="12" fill="#666" opacity=".5"/>
+        <path d="M190 16 l34 -5 l-12 5 l12 5z M200 16 l5 -11 l3 11 l-3 11z" fill="#22252b"/>
+        <path d="M196 22 L60 56" stroke="#c4122f" stroke-width="1.4" stroke-dasharray="3 3"/>
+      </svg>
+      <div class="k">GULF OF OMAN · IRAN BLOCKADE</div>
+      <h3>US military says it disabled the M/V Pacific Archer as it tried to run its blockade of Iran</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#f1d3a1"/><rect y="70" width="245" height="16" fill="#c89c5e"/>
+        <rect x="20" y="36" width="9" height="34" fill="#7b6e5c"/><rect x="34" y="24" width="9" height="46" fill="#7b6e5c"/>
+        <rect x="52" y="50" width="38" height="20" fill="#9a8c76"/><ellipse cx="71" cy="50" rx="19" ry="6" fill="#b3a68f"/>
+        <path d="M38 24 q-8 -14 2 -24 q2 10 8 5 q4 12 -10 19z" fill="#ff8a1e"/>
+        <circle cx="58" cy="10" r="9" fill="#555" opacity=".6"/>
+        <g transform="translate(120 14)"><rect width="34" height="50" rx="5" fill="#16181d"/><rect y="12" width="34" height="5" fill="#e0a126"/><rect y="33" width="34" height="5" fill="#e0a126"/></g>
+        <text x="166" y="38" font-family="Head" font-weight="700" font-size="22" fill="#16181d">$95.44</text>
+        <text x="167" y="56" font-family="Cond" font-weight="600" font-size="12" fill="#16181d">Brent, a barrel</text>
+      </svg>
+      <div class="k">SAUDI ARABIA · ENERGY</div>
+      <h3>Projectile hits Aramco's Jazan refinery, killing a worker; oil logs first weekly gain in November</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#d9d3c7"/>
+        <path d="M0 86 L0 50 L30 50 L30 38 L60 38 L60 56 L90 56 L90 30 L118 30 L118 48 L150 48 L150 40 L184 40 L184 58 L215 58 L215 44 L245 44 L245 86Z" fill="#8f8574"/>
+        <path d="M90 30 L104 20 L118 30Z" fill="#6f6658"/>
+        <circle cx="160" cy="26" r="13" fill="#ff8a1e"/><circle cx="148" cy="12" r="9" fill="#555" opacity=".6"/><circle cx="170" cy="8" r="8" fill="#666" opacity=".5"/>
+        <path d="M225 4 L170 24" stroke="#16181d" stroke-width="1.6" stroke-dasharray="3 3"/>
+        <rect x="8" y="64" width="64" height="16" fill="#16181d"/><text x="14" y="76" class="lbl" fill="#fff">GAZA · 9 killed</text>
+      </svg>
+      <div class="k">MIDDLE EAST · GAZA</div>
+      <h3>Israeli strikes kill at least nine in Gaza, including Hamas official Khaled Abu Nada</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
         <defs><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a33"/><stop offset="1" stop-color="#2b3f66"/></linearGradient></defs>
-        <rect width="396" height="140" fill="url(#night)"/>
-        <g stroke="#ffdd55" stroke-width="2.4" stroke-linecap="round">
-          <path d="M360 6 L262 70" opacity=".9"/><path d="M392 20 L300 78" opacity=".75"/><path d="M380 2 L330 40" opacity=".6"/>
-        </g>
-        <circle cx="262" cy="70" r="5" fill="#fff3a8"/><circle cx="300" cy="78" r="4" fill="#fff3a8"/>
-        <path d="M0 140 L0 104 L18 104 L18 88 L34 88 L34 98 L50 98 L50 76 L60 70 L70 76 L70 100 L88 100 L88 84 L108 84 L108 106 L128 106 L128 92 L150 92 L150 108 L176 108 L176 96 L196 96 L196 140Z" fill="#0a0f1d"/>
-        <path d="M58 60 q2 -10 0 -16 q6 6 6 16z" fill="#0a0f1d"/>
-        <g fill="#f4c542" opacity=".55"><rect x="22" y="94" width="3" height="3"/><rect x="40" y="104" width="3" height="3"/><rect x="92" y="90" width="3" height="3"/><rect x="134" y="98" width="3" height="3"/></g>
-        <circle cx="236" cy="104" r="16" fill="#ff8a1e" opacity=".9"/><circle cx="236" cy="104" r="8" fill="#fff0a0"/>
-        <g stroke="#9fb2d6" stroke-width="2" fill="none">
-          <path d="M300 140 L314 70 L328 140 M306 110 L322 110 M309 94 L319 94 M300 76 L328 76"/>
-          <path d="M356 140 L368 82 L380 140 M361 112 L375 112 M298 80 Q340 96 386 86" />
-        </g>
-        <path d="M200 140 L200 120 L230 120 L230 140Z" fill="#0a0f1d"/>
-        <g font-family="Head" font-weight="600" font-size="12.5" fill="#fff">
-          <rect x="6" y="6" width="170" height="30" fill="#c4122f"/>
-          <text x="12" y="19">KYIV · ballistic missile strike</text><text x="12" y="32" font-weight="400">7 wounded, shopping centre hit</text>
-          <rect x="262" y="122" width="128" height="16" fill="#16181d"/><text x="268" y="134">POWER GRID TARGETED</text>
-        </g>
+        <rect width="245" height="86" fill="url(#night)"/>
+        <g stroke="#ffdd55" stroke-width="2" stroke-linecap="round"><path d="M230 2 L150 44"/><path d="M245 14 L178 50"/></g>
+        <circle cx="150" cy="44" r="4" fill="#fff3a8"/>
+        <path d="M0 86 L0 60 L16 60 L16 50 L30 50 L30 58 L44 58 L44 42 L52 38 L60 42 L60 62 L76 62 L76 52 L94 52 L94 66 L112 66 L112 86Z" fill="#0a0f1d"/>
+        <g stroke="#9fb2d6" stroke-width="1.8" fill="none"><path d="M140 86 L152 40 L164 86 M144 66 L160 66 M141 46 L163 46"/><path d="M196 86 L206 48 L216 86 M199 68 L213 68 M140 48 Q178 60 222 52"/></g>
+        <circle cx="128" cy="72" r="9" fill="#ff8a1e"/>
+        <rect x="4" y="4" width="98" height="16" fill="#c4122f"/><text x="10" y="16" class="lbl" fill="#fff">KYIV · 7 wounded</text>
       </svg>
-      <div class="tagline">EUROPE · WAR IN UKRAINE</div>
-      <h2>Zelenskyy warns Russia is readying another massive strike on Ukraine's power grid</h2>
-      <p class="deck">Ukraine says its drones hit a Krasnodar refinery and a Volgograd air base · Trump says he pressed Putin to pull back "all military aggression" in Europe · Kremlin accuses Kyiv of widening the war after its strike on a Russian warship in Benghazi, Libya</p>
+      <div class="k">EUROPE · WAR IN UKRAINE</div>
+      <h3>Zelenskyy warns Russia is readying another massive strike on Ukraine's power grid</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#f3e3b8"/>
+        <rect x="0" y="0" width="245" height="20" fill="#c60b1e"/><rect x="0" y="66" width="245" height="20" fill="#c60b1e"/>
+        <g transform="translate(92 22)"><rect x="0" y="16" width="62" height="40" fill="#fff" stroke="#16181d" stroke-width="2"/><rect x="18" y="16" width="26" height="4" fill="#16181d"/>
+        <path d="M20 -2 L42 -2 L42 18 L20 18Z" fill="#fff" stroke="#16181d" stroke-width="1.6"/><path d="M25 6 L29 11 L37 2" stroke="#c4122f" stroke-width="2" fill="none"/></g>
+        <text x="10" y="50" font-family="Head" font-weight="700" font-size="18" fill="#16181d">SUNDAY</text>
+        <text x="172" y="50" font-family="Head" font-weight="700" font-size="18" fill="#16181d">VOTE</text>
+      </svg>
+      <div class="k">EUROPE · SPAIN</div>
+      <h3>Spain's snap-election campaign ends as Sánchez vows to defy polls before Sunday's vote</h3>
+    </article>
+
+    <article class="tile">
+      <svg id="seats" viewBox="0 0 245 86" preserveAspectRatio="none"><rect width="245" height="86" fill="#ece5d7"/></svg>
+      <div class="k">ASIA-PACIFIC · NEW ZEALAND</div>
+      <h3>Final count leaves Luxon's coalition one seat short of a majority; Opportunity holds balance</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#f1e6c8"/>
+        <g transform="translate(40 43)" stroke="#b3122c" stroke-width="3"><path d="M0 -30 V30 M-30 0 H30 M-21 -21 L21 21 M21 -21 L-21 21"/><circle r="19" fill="#e2566b"/><circle r="5" cx="-5" cy="-4" fill="#f7c0c8" stroke="none"/></g>
+        <text x="84" y="44" font-family="Head" font-weight="700" font-size="32" fill="#b3122c">12,000+</text>
+        <text x="86" y="64" font-family="Cond" font-weight="600" font-size="13" fill="#16181d">Ebola cases · 5,900+ deaths</text>
+      </svg>
+      <div class="k">AFRICA · DR CONGO</div>
+      <h3>Congo's Ebola outbreak passes 12,000 cases as fighting hampers the response</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#ece5d7"/><g stroke="#cfc6b4"><path d="M0 28 H245 M0 56 H245"/></g>
+        <path d="M6 74 L34 78 L60 64 L88 68 L116 52 L142 56 L168 38 L194 42 L218 22 L240 12" fill="none" stroke="#1b8a3a" stroke-width="3.2"/>
+        <path d="M6 74 L34 78 L60 64 L88 68 L116 52 L142 56 L168 38 L194 42 L218 22 L240 12 L240 86 L6 86Z" fill="#1b8a3a" opacity=".13"/>
+        <text x="8" y="20" font-family="Head" font-weight="700" font-size="17" fill="#16181d">S&amp;P 500  7,297</text>
+        <text x="150" y="80" font-family="Head" font-weight="700" font-size="16" fill="#1b8a3a">▲ 5.6% week</text>
+      </svg>
+      <div class="k">MARKETS · WALL STREET</div>
+      <h3>Stocks rally after Thanksgiving as AI shares rebound; S&amp;P 500 has best week since April 2025</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#c9d0da"/>
+        <circle cx="70" cy="26" r="16" fill="#6c7584"/><circle cx="96" cy="20" r="20" fill="#7d8796"/><circle cx="122" cy="28" r="15" fill="#6c7584"/><rect x="56" y="26" width="80" height="16" fill="#6c7584"/>
+        <g stroke="#2f6fb5" stroke-width="2.2" stroke-linecap="round"><path d="M62 50 l-5 12 M78 50 l-5 12 M110 50 l-5 12 M126 50 l-5 12"/></g>
+        <path d="M98 42 l-9 16 h8 l-6 14 l15 -19 h-8 l6 -11z" fill="#ffd23a" stroke="#16181d"/>
+        <path d="M168 50 l52 -14 l4 4 l-20 10 l-4 16 l-5 2 l-1 -14 l-14 6 l-4 8 l-4 1 l1 -10z" fill="#16181d"/>
+        <text x="8" y="80" font-family="Head" font-weight="700" font-size="13" fill="#16181d">800,000+ without power</text>
+      </svg>
+      <div class="k">UNITED STATES · WEATHER</div>
+      <h3>Thanksgiving storm leaves 800,000+ without power and delays more than 2,200 flights</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#f4d9dd"/>
+        <g transform="translate(30 12)"><path d="M4 20 H60 L56 70 H8Z" fill="#c4122f"/><path d="M20 20 q0 -16 12 -16 q12 0 12 16" fill="none" stroke="#16181d" stroke-width="3"/><text x="32" y="52" text-anchor="middle" font-family="Head" font-weight="700" font-size="17" fill="#fff">SALE</text></g>
+        <g transform="translate(108 18)"><path d="M0 10 L30 10 L44 25 L30 40 L0 40Z" fill="#fff" stroke="#16181d" stroke-width="2"/><circle cx="32" cy="25" r="3" fill="#16181d"/><text x="14" y="31" text-anchor="middle" font-family="Head" font-weight="700" font-size="14" fill="#c4122f">−%</text></g>
+        <text x="160" y="40" font-family="Head" font-weight="700" font-size="22" fill="#16181d">3.8%</text>
+        <text x="160" y="56" font-family="Cond" font-weight="600" font-size="12" fill="#16181d">US inflation</text>
+      </svg>
+      <div class="k">UNITED STATES · BLACK FRIDAY</div>
+      <h3>Black Friday shoppers hunt for bargains as high prices pinch; store visits lag last year</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#e3e1dc"/>
+        <rect x="26" y="20" width="44" height="58" rx="7" fill="#16181d"/><rect x="30" y="26" width="36" height="44" fill="#9fb2d6"/>
+        <circle cx="200" cy="44" r="24" fill="#16181d"/><circle cx="200" cy="44" r="15" fill="none" stroke="#fff" stroke-width="3"/><path d="M190 44 L200 34 L210 44 L200 54Z" fill="#fff"/>
+        <g transform="translate(122 44) rotate(-30)"><rect x="-22" y="-8" width="30" height="16" rx="3" fill="#8b5a2b"/><rect x="6" y="-3" width="30" height="6" fill="#8b5a2b"/></g>
+        <rect x="96" y="66" width="56" height="8" fill="#8b5a2b"/>
+      </svg>
+      <div class="k">TECH · COURTS</div>
+      <h3>OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring suppliers</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#8a7357"/><rect x="80" y="0" width="86" height="86" fill="#4e3f2e"/>
+        <rect x="80" y="46" width="86" height="40" fill="#3d6f8e"/><path d="M80 46 q10 -4 21 0 t22 0 t22 0 t21 0" stroke="#9ec3d8" stroke-width="2" fill="none"/>
+        <g transform="translate(26 22)"><path d="M0 22 Q0 0 22 0 Q44 0 44 22Z" fill="#f2b400"/><rect x="-4" y="20" width="52" height="6" fill="#d89c00"/><rect x="18" y="6" width="8" height="8" fill="#fff6c2"/></g>
+        <path d="M123 0 V40" stroke="#c9b48f" stroke-width="2"/><rect x="117" y="30" width="12" height="12" fill="#e0a126"/>
+        <text x="174" y="38" font-family="Head" font-weight="700" font-size="22" fill="#fff">13 dead</text><text x="174" y="58" font-family="Cond" font-weight="600" font-size="13" fill="#fff">13 missing</text>
+      </svg>
+      <div class="k">ASIA · INDONESIA</div>
+      <h3>Thirteen miners found dead in a flooded pit in West Java; 13 others still missing</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#d8dfcf"/><rect y="60" width="245" height="26" fill="#93a37a"/>
+        <g stroke="#3c3c3c" stroke-width="1.6"><path d="M0 50 H245 M0 40 H245"/><path d="M10 34 V60 M50 34 V60 M90 34 V60 M130 34 V60 M170 34 V60 M210 34 V60"/></g>
+        <path d="M0 45 L245 45" stroke="#3c3c3c" stroke-width="1" stroke-dasharray="2 3"/>
+        <text x="8" y="22" font-family="Head" font-weight="700" font-size="15" fill="#16181d">NORTH</text><text x="8" y="80" font-family="Head" font-weight="700" font-size="15" fill="#16181d">SOUTH</text>
+        <path d="M150 20 L150 70 M144 62 L150 72 L156 62" stroke="#c4122f" stroke-width="3" fill="none"/>
+        <text x="164" y="22" font-family="Head" font-weight="700" font-size="20" fill="#c4122f">~40×</text>
+      </svg>
+      <div class="k">ASIA · KOREAN PENINSULA</div>
+      <h3>North Korean troops crossed the border about 40 times in two months, Seoul lawmaker says</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#f0d9a8"/>
+        <circle cx="205" cy="22" r="14" fill="#f29b1d"/><g stroke="#f29b1d" stroke-width="2.5"><path d="M205 2 V-4 M182 22 H176 M190 8 L186 4 M220 8 L224 4"/></g>
+        <path d="M40 46 H120 Q116 76 80 76 Q44 76 40 46Z" fill="#8b5a2b"/><ellipse cx="80" cy="46" rx="40" ry="6" fill="#6b4420"/>
+        <path d="M130 70 l14 -16 l14 10 l16 -22 l18 30" stroke="#a0521d" stroke-width="2" fill="none"/>
+        <text x="132" y="82" font-family="Head" font-weight="700" font-size="13" fill="#16181d">16 hotspots</text>
+      </svg>
+      <div class="k">UN · HUNGER</div>
+      <h3>Hunger to worsen in 16 hotspots, UN warns; famine risk in Sudan and South Sudan</h3>
+    </article>
+
+    <article class="tile">
+      <svg viewBox="0 0 245 86" preserveAspectRatio="none">
+        <rect width="245" height="86" fill="#dcebf2"/>
+        <g transform="translate(22 50) rotate(-35)"><rect x="0" y="-7" width="60" height="14" rx="2" fill="#fff" stroke="#16181d" stroke-width="2"/><rect x="2" y="-5" width="34" height="10" fill="#2f6fb5"/><rect x="60" y="-2" width="16" height="4" fill="#16181d"/><rect x="-10" y="-9" width="10" height="18" fill="#16181d"/></g>
+        <path d="M116 18 L140 30 L162 44 L186 58 L216 70" stroke="#2f6fb5" stroke-width="3" fill="none"/><path d="M208 62 L218 71 L205 74" fill="none" stroke="#2f6fb5" stroke-width="3"/>
+        <text x="118" y="80" font-family="Head" font-weight="700" font-size="15" fill="#16181d">−91% since 2000</text>
+      </svg>
+      <div class="k">HEALTH · WHO</div>
+      <h3>Measles deaths hit a historic low: 72,000 in 2025, but vaccination gaps threaten progress</h3>
     </article>
   </section>
 
-  <section class="rowB">
-    <div class="card">
-      <div class="k">NEW ZEALAND · ELECTION</div>
-      <svg id="seats" width="240" height="70" viewBox="0 0 240 70"></svg>
-      <h3>Final count: Luxon's coalition one seat short of a majority</h3>
-      <p>65 of 130 seats; centrist Opportunity (7) holds the balance</p>
-    </div>
-    <div class="card">
-      <div class="k">MARKETS · WALL STREET</div>
-      <svg width="240" height="70" viewBox="0 0 240 70">
-        <rect width="240" height="70" fill="#ece5d7"/>
-        <g stroke="#cfc6b4" stroke-width="1"><path d="M0 17.5 H240 M0 35 H240 M0 52.5 H240"/></g>
-        <path d="M6 58 L30 62 L52 50 L74 54 L98 40 L120 44 L142 30 L166 34 L188 20 L212 14 L234 8" fill="none" stroke="#1b8a3a" stroke-width="3"/>
-        <path d="M6 58 L30 62 L52 50 L74 54 L98 40 L120 44 L142 30 L166 34 L188 20 L212 14 L234 8 L234 70 L6 70Z" fill="#1b8a3a" opacity=".12"/>
-        <text x="8" y="16" font-family="Head" font-weight="700" font-size="15" fill="#16181d">S&amp;P 500  7,297</text>
-        <text x="150" y="64" font-family="Head" font-weight="700" font-size="15" fill="#1b8a3a">▲ 5.6% week</text>
-      </svg>
-      <h3>Stocks rally after Thanksgiving as AI shares rebound</h3>
-      <p>S&amp;P 500 +1.6% on the day; its best week since April 2025</p>
-    </div>
-    <div class="card">
-      <div class="k">AFRICA · HEALTH</div>
-      <svg width="240" height="70" viewBox="0 0 240 70">
-        <rect width="240" height="70" fill="#ece5d7"/>
-        <g transform="translate(36 35)" stroke="#b3122c" stroke-width="3">
-          <path d="M0 -26 V26 M-26 0 H26 M-18 -18 L18 18 M18 -18 L-18 18"/>
-          <circle r="17" fill="#e2566b" stroke="#b3122c"/>
-          <circle r="5" cx="-5" cy="-4" fill="#f7c0c8" stroke="none"/><circle r="3.5" cx="6" cy="6" fill="#f7c0c8" stroke="none"/>
-        </g>
-        <text x="76" y="36" font-family="Head" font-weight="700" font-size="30" fill="#b3122c">12,000+</text>
-        <text x="77" y="56" font-family="Cond" font-weight="600" font-size="13" fill="#16181d">Ebola cases · 5,900+ deaths</text>
-      </svg>
-      <h3>DR Congo's Ebola outbreak passes 12,000 cases</h3>
-      <p>Fighting between rebels and troops hampers the response</p>
-    </div>
-    <div class="card">
-      <div class="k">UNITED STATES</div>
-      <svg width="240" height="70" viewBox="0 0 240 70">
-        <rect width="240" height="70" fill="#ece5d7"/>
-        <g transform="translate(8 6)">
-          <circle cx="26" cy="22" r="13" fill="#7d8796"/><circle cx="44" cy="17" r="16" fill="#8d97a6"/><circle cx="62" cy="24" r="12" fill="#7d8796"/><rect x="18" y="22" width="52" height="14" fill="#7d8796"/>
-          <g stroke="#2f6fb5" stroke-width="2.2" stroke-linecap="round"><path d="M24 42 l-4 10 M36 42 l-4 10 M48 42 l-4 10 M60 42 l-4 10"/></g>
-          <path d="M46 36 l-8 14 h7 l-5 12 l13 -17 h-7 l5 -9z" fill="#ffd23a" stroke="#16181d" stroke-width="1"/>
-        </g>
-        <g transform="translate(150 8)">
-          <path d="M4 18 H56 L52 60 H8Z" fill="#c4122f"/>
-          <path d="M18 18 q0 -14 12 -14 q12 0 12 14" fill="none" stroke="#16181d" stroke-width="3"/>
-          <text x="30" y="46" text-anchor="middle" font-family="Head" font-weight="700" font-size="18" fill="#fff">SALE</text>
-        </g>
-      </svg>
-      <h3>Storm hits Thanksgiving travel; Black Friday shoppers pinched</h3>
-      <p>800,000+ lost power, 2,200+ flights delayed; inflation at 3.8%</p>
-    </div>
-  </section>
-
-  <section class="grid">
-    <div class="col">
-      <div class="sec"><h4 style="background:#2f5d8a"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M1 7 H13 M7 1 Q3 7 7 13 Q11 7 7 1" fill="none" stroke="#fff" stroke-width="1.2"/></svg>EUROPE</h4>
-      <p class="it"><b>SPAIN</b> Snap-election campaign ends; Sánchez defies polls before Sunday's vote</p>
-      <p class="it"><b>POLAND</b> Signs ~$300m, five-year Palantir deal for army AI software</p>
-      <p class="it"><b>SERBIA</b> Student movement still has no PM a month after its election win</p>
-      <p class="it"><b>ITALY</b> Mourns two technicians killed at a Kuwaiti air-defence site</p></div>
-      <div class="sec"><h4 style="background:#9a5b16"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 12 Q7 0 12 12Z" fill="#fff"/></svg>MIDDLE EAST</h4>
-      <p class="it"><b>GAZA</b> Israeli strikes kill at least nine, including a Hamas official</p>
-      <p class="it"><b>IRAQ</b> Trump backs PM al-Zaidi's push to end oil smuggling, disarm militias</p>
-      <p class="it"><b>YEMEN</b> Houthis say a strike in Taiz killed 11, mostly children</p>
-      <p class="it"><b>ISRAEL</b> Katz threatens to move a million Gazans south unless Hamas disarms</p></div>
-    </div>
-    <div class="col">
-      <div class="sec"><h4 style="background:#b0631a"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="#fff"/></svg>AFRICA</h4>
-      <p class="it"><b>EGYPT</b> Driver arrested over Cairo fuel-tanker fire that killed 31</p>
-      <p class="it"><b>NIGER</b> Gunmen kill 13 soldiers in attack on a Tillaberi outpost</p>
-      <p class="it"><b>ETHIOPIA</b> Fighting flares near Badme on the Eritrean border; families flee</p>
-      <p class="it"><b>S. AFRICA</b> Top court throws out challenges to the NHI health law</p></div>
-      <div class="sec"><h4 style="background:#2d7a4b"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1 L11 1 L9 7 L11 13 L5 13 L3 7Z" fill="#fff"/></svg>AMERICAS</h4>
-      <p class="it"><b>USA</b> OpenAI countersues Apple, alleging theft of trade secrets</p>
-      <p class="it"><b>PERU–BOLIVIA</b> Presidents hold first joint cabinet in five years</p>
-      <p class="it"><b>COSTA RICA</b> Bars UN rapporteur Francesca Albanese; UN rights chief objects</p>
-      <p class="it"><b>ECUADOR</b> "Vote at home" under way for local elections</p></div>
-    </div>
-    <div class="col">
-      <div class="sec"><h4 style="background:#7a2d6e"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="#fff"/><circle cx="7" cy="7" r="2.5" fill="#7a2d6e"/></svg>ASIA-PACIFIC</h4>
-      <p class="it"><b>INDONESIA</b> 13 miners found dead in a flooded West Java pit; 13 missing</p>
-      <p class="it"><b>JAPAN</b> Senate rejects censure of education minister, 124–120</p>
-      <p class="it"><b>KOREAS</b> North's troops crossed the border ~40 times in two months</p>
-      <p class="it"><b>INDIA</b> Police free 92 Indonesians, 72 Malaysians held by a fraud gang</p>
-      <p class="it"><b>NEPAL</b> Moves to declare dead 4,000 missing since August glacier flood</p></div>
-      <div class="sec"><h4 style="background:#1d6f8f"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M5 1 H9 V5 H13 V9 H9 V13 H5 V9 H1 V5 H5Z" fill="#fff"/></svg>HEALTH · SCIENCE</h4>
-      <p class="it"><b>WHO</b> Measles deaths at historic low: 72,000 in 2025, down 91% since 2000</p>
-      <p class="it"><b>HIV</b> Cheap generic lenacapavir jab reaches Africa; Uganda next</p>
-      <p class="it"><b>BRAZIL</b> Lab-bred mosquitoes cut dengue in children, study finds</p></div>
-    </div>
-    <div class="col">
-      <div class="sec"><h4 style="background:#3b3f47"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 12 L5 7 L8 9 L13 2" fill="none" stroke="#fff" stroke-width="2"/></svg>BUSINESS · TECH</h4>
-      <p class="it"><b>NVIDIA</b> FT: halts AI-server deliveries to four Southeast Asian states</p>
-      <p class="it"><b>TOYOTA</b> Global output falls 8.1% in October on weak China demand</p>
-      <p class="it"><b>OPEC+</b> Set to keep early-2027 output targets unchanged, sources say</p>
-      <p class="it"><b>BANK OF ENGLAND</b> Warns AI financing threatens financial stability</p></div>
-      <div class="sec"><h4 style="background:#8a1c2b"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 6 H12 Q11 13 7 13 Q3 13 2 6Z" fill="#fff"/></svg>HUMANITARIAN</h4>
-      <p class="it"><b>UN · FAO/WFP</b> Hunger to worsen in 16 hotspots; famine risk in Sudan, South Sudan</p>
-      <p class="it"><b>CANARIES</b> Migrant boat found off El Hierro with eight bodies aboard</p>
-      <p class="it"><b>SUDAN</b> UN: drones caused nearly three-quarters of confirmed civilian war deaths this year</p></div>
+  <section class="also">
+    <h4>ALSO ON FRIDAY 27 NOVEMBER</h4>
+    <div class="cols">
+      <div>
+        <p class="it"><b>POLAND</b>$300m Palantir AI deal for its army</p>
+        <p class="it"><b>SERBIA</b>Student bloc still has no prime minister</p>
+        <p class="it"><b>CANARIES</b>Migrant boat with 8 bodies off El Hierro</p>
+        <p class="it"><b>RUSSIA</b>Kremlin says Kyiv widened war to Libya</p>
+        <p class="it"><b>UK</b>BoE warns AI financing risks stability</p>
+        <p class="it"><b>USA</b>Trump says he urged Putin to pull back</p>
+      </div>
+      <div>
+        <p class="it"><b>IRAQ</b>Trump backs PM al-Zaidi on smuggling</p>
+        <p class="it"><b>YEMEN</b>Coalition says it hit 50 Houthi targets</p>
+        <p class="it"><b>EGYPT</b>Driver held over Cairo tanker fire</p>
+        <p class="it"><b>NIGER</b>13 soldiers killed in Tillaberi attack</p>
+        <p class="it"><b>ETHIOPIA</b>Fighting near Badme, Eritrea border</p>
+        <p class="it"><b>S. AFRICA</b>Top court upholds NHI health law</p>
+      </div>
+      <div>
+        <p class="it"><b>PERU–BOLIVIA</b>First joint cabinet in five years</p>
+        <p class="it"><b>COSTA RICA</b>Bars UN rapporteur Albanese</p>
+        <p class="it"><b>ECUADOR</b>"Vote at home" begins for local polls</p>
+        <p class="it"><b>BRAZIL</b>Bred mosquitoes cut dengue in kids</p>
+        <p class="it"><b>HIV</b>Generic lenacapavir jab reaches Africa</p>
+        <p class="it"><b>OPEC+</b>Set to hold output steady, sources say</p>
+      </div>
+      <div>
+        <p class="it"><b>JAPAN</b>Senate rejects censure motion, 124–120</p>
+        <p class="it"><b>INDIA</b>164 freed from Delhi scam ring</p>
+        <p class="it"><b>NEPAL</b>To declare 4,000 flood-missing dead</p>
+        <p class="it"><b>TAIWAN</b>Last push before Saturday's polls</p>
+        <p class="it"><b>TOYOTA</b>October output falls 8.1% on China</p>
+        <p class="it"><b>NVIDIA</b>FT: halts AI servers to SE Asia</p>
+      </div>
     </div>
   </section>
 
   <div class="src">Sources: Reuters, AP, UN News, Xinhua, Kyodo, Yonhap, Al Jazeera, Anadolu, WHO, FT, Africa Center. Every story here was reported on Friday 27 November 2026.</div>
-
   <footer class="ticker">
-    <span class="lbl">MARKETS · FRI 27 NOV 2026</span>
+    <span class="tag">MARKETS · FRI 27 NOV 2026</span>
     <span>S&amp;P 500 7,297.49 <span class="up">▲1.60%</span></span>
     <span>Nasdaq 24,129.50 <span class="up">▲2.31%</span></span>
     <span>Dow 50,774.94 <span class="up">▲1.18%</span></span>
@@ -270,23 +288,24 @@ html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--
     <span>WTI $83.08 <span class="dn">▼0.7%</span></span>
   </footer>
 </div>
-
 <script>
 const svg = document.getElementById('seats');
 const parties = [[65, '#2f5d8a'], [7, '#1fa39a'], [58, '#c4122f']];
 const colors = parties.flatMap(([n, c]) => Array(n).fill(c));
-const rows = 5, total = 130, cx = 120, cy = 66;
-const radii = Array.from({ length: rows }, (_, i) => 26 + i * 9.5);
+const rows = 5, total = 130, cx = 122, cy = 78;
+const radii = Array.from({ length: rows }, (_, i) => 30 + i * 10);
 const per = radii.map(r => r / radii.reduce((a, b) => a + b, 0) * total);
 const counts = per.map(Math.floor);
-let left = total - counts.reduce((a, b) => a + b, 0);
+const left = total - counts.reduce((a, b) => a + b, 0);
 per.map((p, i) => [p - counts[i], i]).sort((a, b) => b[0] - a[0]).slice(0, left).forEach(([, i]) => counts[i]++);
 const seats = [];
 radii.forEach((r, i) => { for (let k = 0; k < counts[i]; k++) { const a = Math.PI - Math.PI * k / (counts[i] - 1); seats.push({ a, x: cx + r * Math.cos(a), y: cy - r * Math.sin(a) }); } });
 seats.sort((p, q) => q.a - p.a);
-seats.forEach((s, i) => { const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('cx', s.x); c.setAttribute('cy', s.y); c.setAttribute('r', 3.3); c.setAttribute('fill', colors[i]); svg.appendChild(c); });
-const label = (x, t, c) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'text'); e.setAttribute('x', x); e.setAttribute('y', 66); e.setAttribute('font-family', 'Head'); e.setAttribute('font-weight', '700'); e.setAttribute('font-size', '14'); e.setAttribute('fill', c); e.setAttribute('text-anchor', 'middle'); e.textContent = t; svg.appendChild(e); };
-label(20, '65', '#2f5d8a'); label(120, '7', '#1fa39a'); label(220, '58', '#c4122f');
+const add = (tag, attrs, text) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); if (text) e.textContent = text; svg.appendChild(e); return e; };
+seats.forEach((s, i) => add('circle', { cx: s.x, cy: s.y, r: 3.4, fill: colors[i] }));
+const label = (x, t, c) => add('text', { x, y: 80, 'font-family': 'Head', 'font-weight': 700, 'font-size': 17, fill: c, 'text-anchor': 'middle' }, t);
+label(30, '65', '#2f5d8a'); label(122, '7', '#1fa39a'); label(214, '58', '#c4122f');
+add('text', { x: 239, y: 16, 'font-family': 'Head', 'font-weight': 600, 'font-size': 11, fill: '#16181d', 'text-anchor': 'end' }, '66 needed');
 </script>
 </body>
 </html>
