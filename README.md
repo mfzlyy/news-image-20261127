@@ -1,2 +1,19 @@
 # news-image-20261127
-make.fun entry: Friday 27 November 2026's world news in one image
+
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/mfzlyy/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/mfzlyy/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
+A one-page broadsheet infographic of the world's news on Friday 27 November 2026: 34 stories across six regions, with hand-drawn SVG scenes, a seat chart, a market chart and a markets ticker. The image is rendered from `render/news.html` with headless Chrome; `main.ts` checks it and writes it to `/output/entry.png`.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+To re-render the image (needs Google Chrome and the OFL fonts Roboto Condensed, Oswald and Playfair Display in `../fonts`): `./render/render.sh`
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqh5x0kk&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
