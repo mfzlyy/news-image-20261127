@@ -42,6 +42,14 @@ html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--
 .it { font-size: 13px; line-height: 15.5px; margin-bottom: 5px; }
 .it b { font-family: 'Head'; font-weight: 600; letter-spacing: 0.4px; font-size: 12.5px; color: var(--red); margin-right: 3px; }
 
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 6px; border-top: 2px solid var(--rule); }
+.grid .col { padding: 5px 9px 0; border-left: 1px solid #b9b2a5; }
+.grid .col:first-child { border-left: 0; padding-left: 0; }
+.grid .col:last-child { padding-right: 0; }
+.sec { margin-bottom: 4px; }
+.sec h4 { font-family: 'Head'; font-weight: 700; font-size: 13px; letter-spacing: 1.6px; color: #fff; padding: 2px 6px 1px; margin-bottom: 3px; display: flex; align-items: center; gap: 5px; }
+.grid .it { font-size: 12.8px; line-height: 14.6px; margin-bottom: 3.5px; }
+.grid .it b { font-size: 12.2px; }
 .band { row-gap: 6px; margin-top: 4px; border-top: 2px solid var(--rule); padding-top: 5px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .band .t { display: flex; gap: 6px; align-items: flex-start; }
 .band svg { flex: none; }
@@ -62,7 +70,7 @@ html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--
       <div class="kick">THE WORLD IN ONE DAY · DAILY NEWS SUMMARY</div>
       <h1>Friday 27 November 2026</h1>
     </div>
-    <div class="box"><b>34 stories · 6 regions</b><br>events of 27 Nov 2026, as reported that day<br>by wire services and the UN</div>
+    <div class="box"><b>37 stories · 8 sections</b><br>events of 27 Nov 2026, as reported that day<br>by wire services and the UN</div>
   </header>
 
   <section class="rowA">
@@ -201,73 +209,53 @@ html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--
     </div>
   </section>
 
-  <section class="rowC">
+  <section class="grid">
     <div class="col">
-      <h4 style="background:#2f5d8a">EUROPE</h4>
+      <div class="sec"><h4 style="background:#2f5d8a"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M1 7 H13 M7 1 Q3 7 7 13 Q11 7 7 1" fill="none" stroke="#fff" stroke-width="1.2"/></svg>EUROPE</h4>
       <p class="it"><b>SPAIN</b> Snap-election campaign ends; Sánchez defies polls before Sunday's vote</p>
-      <p class="it"><b>POLAND</b> Signs ~$300m, five-year deal for Palantir AI software for army commanders</p>
-      <p class="it"><b>SERBIA</b> Student movement still has no prime minister a month after its election win</p>
-      <p class="it"><b>CANARIES</b> Migrant boat found off El Hierro with eight bodies aboard</p>
-      <p class="it"><b>ITALY</b> Mourns two Rheinmetall technicians killed at a Kuwaiti air-defence site</p>
-    </div>
-    <div class="col">
-      <h4 style="background:#9a5b16">MIDEAST · AFRICA</h4>
+      <p class="it"><b>POLAND</b> Signs ~$300m, five-year Palantir deal for army AI software</p>
+      <p class="it"><b>SERBIA</b> Student movement still has no PM a month after its election win</p>
+      <p class="it"><b>ITALY</b> Mourns two technicians killed at a Kuwaiti air-defence site</p></div>
+      <div class="sec"><h4 style="background:#9a5b16"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 12 Q7 0 12 12Z" fill="#fff"/></svg>MIDDLE EAST</h4>
       <p class="it"><b>GAZA</b> Israeli strikes kill at least nine, including a Hamas official</p>
-      <p class="it"><b>IRAQ</b> Trump backs PM al-Zaidi's drive to stop oil smuggling and disarm militias</p>
-      <p class="it"><b>EGYPT</b> Driver arrested over Cairo fuel-tanker crash and fire that killed 31</p>
+      <p class="it"><b>IRAQ</b> Trump backs PM al-Zaidi's push to end oil smuggling, disarm militias</p>
+      <p class="it"><b>YEMEN</b> Houthis say a strike in Taiz killed 11, mostly children</p>
+      <p class="it"><b>ISRAEL</b> Katz threatens to move a million Gazans south unless Hamas disarms</p></div>
+    </div>
+    <div class="col">
+      <div class="sec"><h4 style="background:#b0631a"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="#fff"/></svg>AFRICA</h4>
+      <p class="it"><b>EGYPT</b> Driver arrested over Cairo fuel-tanker fire that killed 31</p>
       <p class="it"><b>NIGER</b> Gunmen kill 13 soldiers in attack on a Tillaberi outpost</p>
-      <p class="it"><b>S. AFRICA</b> Constitutional Court throws out challenges to the NHI health law</p>
+      <p class="it"><b>ETHIOPIA</b> Fighting flares near Badme on the Eritrean border; families flee</p>
+      <p class="it"><b>S. AFRICA</b> Top court throws out challenges to the NHI health law</p></div>
+      <div class="sec"><h4 style="background:#2d7a4b"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1 L11 1 L9 7 L11 13 L5 13 L3 7Z" fill="#fff"/></svg>AMERICAS</h4>
+      <p class="it"><b>USA</b> OpenAI countersues Apple, alleging theft of trade secrets</p>
+      <p class="it"><b>PERU–BOLIVIA</b> Presidents hold first joint cabinet in five years</p>
+      <p class="it"><b>COSTA RICA</b> Bars UN rapporteur Francesca Albanese; UN rights chief objects</p>
+      <p class="it"><b>ECUADOR</b> "Vote at home" under way for local elections</p></div>
     </div>
     <div class="col">
-      <h4 style="background:#2d7a4b">AMERICAS</h4>
-      <p class="it"><b>USA</b> OpenAI countersues Apple, accusing it of stealing trade secrets</p>
-      <p class="it"><b>PERU–BOLIVIA</b> Presidents hold first joint cabinet meeting in five years</p>
-      <p class="it"><b>COSTA RICA</b> Denies entry to UN rapporteur Francesca Albanese; UN rights chief objects</p>
-      <p class="it"><b>BRAZIL</b> Study: lab-bred mosquitoes cut dengue and chikungunya in children</p>
-      <p class="it"><b>ECUADOR</b> Early "vote at home" under way for local elections</p>
+      <div class="sec"><h4 style="background:#7a2d6e"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="#fff"/><circle cx="7" cy="7" r="2.5" fill="#7a2d6e"/></svg>ASIA-PACIFIC</h4>
+      <p class="it"><b>INDONESIA</b> 13 miners found dead in a flooded West Java pit; 13 missing</p>
+      <p class="it"><b>JAPAN</b> Senate rejects censure of education minister, 124–120</p>
+      <p class="it"><b>KOREAS</b> North's troops crossed the border ~40 times in two months</p>
+      <p class="it"><b>INDIA</b> Police free 92 Indonesians, 72 Malaysians held by a fraud gang</p>
+      <p class="it"><b>NEPAL</b> Moves to declare dead 4,000 missing since August glacier flood</p></div>
+      <div class="sec"><h4 style="background:#1d6f8f"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M5 1 H9 V5 H13 V9 H9 V13 H5 V9 H1 V5 H5Z" fill="#fff"/></svg>HEALTH · SCIENCE</h4>
+      <p class="it"><b>WHO</b> Measles deaths at historic low: 72,000 in 2025, down 91% since 2000</p>
+      <p class="it"><b>HIV</b> Cheap generic lenacapavir jab reaches Africa; Uganda next</p>
+      <p class="it"><b>BRAZIL</b> Lab-bred mosquitoes cut dengue in children, study finds</p></div>
     </div>
     <div class="col">
-      <h4 style="background:#7a2d6e">ASIA-PACIFIC</h4>
-      <p class="it"><b>INDONESIA</b> 13 miners found dead in a flooded West Java pit; 13 still missing</p>
-      <p class="it"><b>JAPAN</b> Senate rejects censure of PM Takaichi's education minister, 124–120</p>
-      <p class="it"><b>KOREAS</b> North's troops crossed the border about 40 times in two months</p>
-      <p class="it"><b>INDIA</b> Police free 92 Indonesians and 72 Malaysians held by a fraud gang</p>
-      <p class="it"><b>NEPAL</b> Moves to declare dead 4,000 missing since August glacier flood</p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><rect x="11" y="2" width="8" height="5" fill="#16181d"/><rect x="9" y="7" width="12" height="16" rx="2" fill="#2f6fb5"/><path d="M15 23 V29" stroke="#16181d" stroke-width="2"/><path d="M11 12 H19 M11 16 H19" stroke="#fff" stroke-width="1.5"/></svg>
-      <p class="it"><b>WHO</b> Measles deaths at a historic low: 72,000 in 2025, down 91% since 2000</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><path d="M3 14 H27 Q26 26 15 26 Q4 26 3 14Z" fill="#9a5b16"/><path d="M8 10 q2 -6 0 -8 M15 10 q2 -6 0 -8 M22 10 q2 -6 0 -8" stroke="#16181d" stroke-width="1.6" fill="none"/></svg>
-      <p class="it"><b>UN · FAO/WFP</b> Hunger to worsen in 16 hotspots; famine risk in Sudan and South Sudan as El Niño builds</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><path d="M4 26 L22 8" stroke="#16181d" stroke-width="3"/><rect x="18" y="2" width="8" height="12" transform="rotate(45 22 8)" fill="#2d7a4b"/><path d="M4 26 l3 -1 l-2 -2z" fill="#16181d"/></svg>
-      <p class="it"><b>HIV</b> Cheap generic lenacapavir jab reaches Africa; Uganda next after Zambia</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><rect x="4" y="6" width="22" height="16" rx="2" fill="#16181d"/><rect x="7" y="9" width="16" height="10" fill="#7ee08f"/><path d="M11 26 H19 M15 22 V26" stroke="#16181d" stroke-width="2"/></svg>
-      <p class="it"><b>AI CHIPS</b> FT: Nvidia halts AI-server deliveries to four Southeast Asian states</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><path d="M15 2 L19 12 L15 10 L11 12Z" fill="#c4122f"/><rect x="11" y="10" width="8" height="12" fill="#e9e6df" stroke="#16181d"/><path d="M11 22 L7 28 H23 L19 22" fill="#16181d"/></svg>
-      <p class="it"><b>SPACE</b> NASA readies NG-25 cargo flight carrying a space-crop chamber to the ISS</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><path d="M3 20 L7 12 H23 L27 20 V24 H3Z" fill="#2f5d8a"/><circle cx="9" cy="24" r="3" fill="#16181d"/><circle cx="21" cy="24" r="3" fill="#16181d"/></svg>
-      <p class="it"><b>TOYOTA</b> Global output falls 8.1% in October, a fourth monthly drop, on weak China demand</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><rect x="8" y="6" width="14" height="20" rx="3" fill="#16181d"/><path d="M12 6 V3 H18 V6" stroke="#16181d" stroke-width="2" fill="none"/><path d="M11 16 H19" stroke="#e0a126" stroke-width="3"/></svg>
-      <p class="it"><b>OPEC+</b> Set to keep early-2027 output targets unchanged at Sunday meeting, sources say</p>
-    </div>
-    <div class="t">
-      <svg width="30" height="30" viewBox="0 0 30 30"><rect x="5" y="12" width="20" height="14" fill="#7a2d6e"/><path d="M10 12 V6 H20 V12" fill="none" stroke="#16181d" stroke-width="2"/><path d="M12 19 H18" stroke="#fff" stroke-width="2"/></svg>
-      <p class="it"><b>TAIWAN</b> Candidates make final push before Saturday's local elections watched by China and US</p>
+      <div class="sec"><h4 style="background:#3b3f47"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 12 L5 7 L8 9 L13 2" fill="none" stroke="#fff" stroke-width="2"/></svg>BUSINESS · TECH</h4>
+      <p class="it"><b>NVIDIA</b> FT: halts AI-server deliveries to four Southeast Asian states</p>
+      <p class="it"><b>TOYOTA</b> Global output falls 8.1% in October on weak China demand</p>
+      <p class="it"><b>OPEC+</b> Set to keep early-2027 output targets unchanged, sources say</p>
+      <p class="it"><b>BANK OF ENGLAND</b> Warns AI financing threatens financial stability</p></div>
+      <div class="sec"><h4 style="background:#8a1c2b"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 6 H12 Q11 13 7 13 Q3 13 2 6Z" fill="#fff"/></svg>HUMANITARIAN</h4>
+      <p class="it"><b>UN · FAO/WFP</b> Hunger to worsen in 16 hotspots; famine risk in Sudan, South Sudan</p>
+      <p class="it"><b>CANARIES</b> Migrant boat found off El Hierro with eight bodies aboard</p>
+      <p class="it"><b>SUDAN</b> UN: drones caused nearly three-quarters of confirmed civilian war deaths this year</p></div>
     </div>
   </section>
 
